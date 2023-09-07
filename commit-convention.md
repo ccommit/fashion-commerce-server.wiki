@@ -1,11 +1,11 @@
 ## 커밋 컨벤션
 ### 커밋 메시지 구조
-<pre><code>commit type: commit message(issue number) // 제목
+<pre><code>commit type: (issue number) commit message // 제목
 
 body // 본문 </code></pre>
 
 ### 제목
-<pre><code>commit type: commit message(issue number)</code></pre>
+<pre><code>commit type: (issue number) commit message</code></pre>
 
 #### Commit Type
 - Feat : 새로운 기능 추가
