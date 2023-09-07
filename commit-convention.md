@@ -13,7 +13,7 @@ body // 본문 </code></pre>
 - Docs : 문서, 주석 수정
 - Refactor : 코드 리팩토링
 - Test : 테스트 관련 작업
-- Chore : 위에 해당되지 않는 기타 작업
+- Etc: 위에 해당되지 않는 기타 작업
 - Init : 프로젝트 초기 생성
 
 #### commit message
